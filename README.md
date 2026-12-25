@@ -44,33 +44,39 @@ Plan your trips with confidence — get real-time weather, local time, currency 
 
 ## .env Configuration
 
-Create a `.env` file in the project root and add your API keys:
+Copy `.env.example` to `.env` and add your own API keys. `.env` is ignored by Git, so real keys stay on your computer.
 
 ```env
 # 🌤 OpenWeatherMap API Key
-WEATHER_API_KEY=0ac62d998d55377ef56995022c766cf2
+WEATHER_API_KEY=your_openweathermap_key
 
 # 🌍 GeoDB Cities API via RapidAPI
-RAPIDAPI_KEY=ba5dc43eb6msh4fa6a93cc243c72p13a482jsn7259857b0ac2
+RAPIDAPI_KEY=your_rapidapi_key
 
 # 💱 Exchange Rate API (via Apilayer)
-EXCHANGE_API_KEY=zhH2jE4UIKNZBgErk7UWNmZyeDlvXhaD
+EXCHANGE_API_KEY=your_apilayer_key
 
 # 📍 Geoapify API Key (for landmarks)
-GEOAPIFY_KEY=e7a5f3616dc240d3996af5de1638e495
+GEOAPIFY_KEY=your_geoapify_key
+```
 
 ## Clone the repository
+
+```bash
 git clone https://github.com/oyemahak/travelbuddy.git
 cd travelbuddy
 
 # Install dependencies
 npm install
 
-# Add your API keys to .env file
+# Copy the example file, then add your API keys to .env
+cp .env.example .env
+
 # Start the server
 npm start
 
 # Visit http://localhost:3000
+```
 
 ## Contact
 
